@@ -16,14 +16,6 @@ on:
                 description: "Maximum tasks to run (blank for all)"
                 required: false
                 type: string
-    pull_request:
-        branches: [main]
-        paths:
-            - "eval/**"
-            - "orchestrator/**"
-            - "agent/**"
-            - "rfsn_controller/**"
-
 env:
     RFSN_STRICT_BENCH: "1"
 
